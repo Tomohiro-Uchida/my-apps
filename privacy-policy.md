@@ -45,4 +45,4 @@ Indigo Software(以下「当社」)は、お客様の個人情報にアクセス
 当社の個人情報への取り組みに関するお問い合せは下記までご連絡ください。  
 Indigo Software  
 〒486-0842　愛知県春日井市六軒屋町1-150　シャトレ愛松春日井302  
-mailto:uchida001tmhr@indigosoftwareinc.com
+mailto: uchida001tmhr@indigosoftwareinc.com
