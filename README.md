@@ -1,6 +1,6 @@
 # Simple Apps for Androd and iOS
 
-[English](../en/README.md)
+[English](./en/README.md)
 
 ## Apps
 1. PM Rename
