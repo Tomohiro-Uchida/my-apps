@@ -2,6 +2,15 @@
 
 [English](./en/README.md)
 
-## Apps
+## アプリ
 1. PM Rename
 2. iMailer
+
+---
+アプリの利用規約
+
+---
+プライバシーポリシー
+
+---
+コンタクト
